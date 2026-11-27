@@ -19,7 +19,7 @@ Built with Kotlin, no Jetpack Compose, no external UI libraries. Single Activity
   - Mobile network type (`5G`, `LTE`, `3G`, `2G`, or `Cell`) when on cellular
   - Status icons: airplane mode, Do Not Disturb, silent, vibrate, alarm, location, VPN, Bluetooth, battery saver
   - Live network down-speed
-  - Notification icons for pending notifications
+  - Notification icons for pending notifications: one per app that has a notification listed on the page, so when you clear the last one from an app, its icon goes away
   - Navigation: the maneuver arrow and the distance to the next turn while Google Maps is navigating
   - Weather: an icon for the current conditions and the temperature (°F or °C)
   - Live activity: just the icon of your most recent live activity, to show something is running (hidden while navigation is showing). Open the popup to see the details
